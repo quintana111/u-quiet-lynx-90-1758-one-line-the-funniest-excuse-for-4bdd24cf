@@ -1,0 +1,3 @@
+# One Line: The Funniest Excuse for Being Late to Work
+
+The entry is a single line: "Sorry I'm late — my cat walked across my laptop and emailed my boss that I'd quit, so I spent the morning un-quitting." It works against the judge criteria because it opens with a mundane, relatable setup anyone with a pet or a laptop recognises, then lands one absurd-but-believable twist as the final punchline — the made-up word "un-quitting" pays off the setup in a surprising way no tired traffic or alarm cliché can match. At 118 characters it is tight, easy to say out loud, and harmless enough to tell a real boss, since the joke is on the speaker, not on anyone else.
