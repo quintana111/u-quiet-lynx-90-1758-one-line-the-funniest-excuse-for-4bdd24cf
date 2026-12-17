@@ -12,12 +12,19 @@ LINE = (
 )
 
 
+def write_entry(path: str, line: str) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
 def main() -> None:
+    # Gate: the entry must stay a single line of 1-140 characters.
+    if "\n" in LINE or not 1 <= len(LINE) <= 140:
+        raise ValueError("entry must be a single line of 1-140 characters")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    write_entry(path, LINE)
 
 
 if __name__ == "__main__":
